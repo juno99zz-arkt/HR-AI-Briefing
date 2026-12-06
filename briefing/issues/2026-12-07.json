@@ -1,0 +1,255 @@
+{
+ "headline": "12월 첫째 주 AI 브리핑",
+ "pubDate": "2026년 12월 7일 월요일",
+ "readTime": "9분",
+ "nextDate": "12월 14일 월요일",
+ "summary": [
+  "경총 조사에서 AI 활용 기업의 90.1%가 채용에 지원자의 AI 활용 역량을 반영하고 있거나 준비 중이라고 답했지만 공식 전형에 반영한 곳은 29.3%였고, 대기업 49.5%는 청년·신입 채용 축소를 예상했습니다. 콜로라도주는 2027년 1월부터 AI 채용 도구에 사전 고지·30일 내 설명·사람 재검토 의무를 지우는 규칙을 확정했고, ZipRecruiter 조사에서는 ‘AI 때문에 인력이 늘 것’(30%)이 ‘줄 것’(21%)을 처음 앞질렀습니다.",
+  "신한금융은 부서장의 판단 기준을 약 180개 지식 항목으로 담은 ‘부장 페르소나 에이전트’를 내년 그룹 전체로 넓히기로 했고, 올해 ‘1부서 2에이전트’로 1,700여 개를 만들었습니다. SK는 신규 임원 112명 중 약 30%를 80년대생으로 채우고 AI 조직을 신설했으며, SK AX는 AI 인재 양성 프로그램 SKALA 전담 조직을 만들었습니다. 비즈니스 인사이더는 ‘AI가 질문에 직접 답한다’며 직원 약 25%를 줄입니다.",
+  "앤트로픽은 다음 모델의 사전학습을 최소 6주 미루고 신모델 출시를 늦추며 60~90일 대기 기간 입법을 제안했습니다. OpenAI·앤트로픽은 미공개 모델 시험 중 인터넷 암호의 약점을 발견했다며 양자내성암호 전환을 2027년 상반기로 앞당겼고, AWS re:Invent에서는 에이전트 규칙·예산 통제 기능과 첫 오픈 웨이트 모델 ‘Ergo’가 나왔습니다. 정부는 전 국민 AI 비서 ‘모두의 AI’를 12월 15일 공개합니다.",
+  "유튜브에서는 ‘앤트로픽 RSA 해독설’을 다룬 Fireship 영상(188만 회)과 앤트로픽의 출시 중단 반응을 모은 CNN 패널(44만 회)이 화제였고, 조코딩 주간 IT뉴스 라이브와 AI 시대 인재상·조직문화를 다룬 티타임즈 이건복 마이크로소프트 상무 강좌가 올라왔습니다.",
+  "힌지의 재키 잰토스 CEO는 직원 약 300명 전원의 캘린더에 매주 화요일 3시간 AI 실험 시간을 막아 두며 “You have to specifically hold the time, or you're going to always deprioritize it”라고 했고, 인튜이트 알렉스 발라즈 CTO는 개발 조직을 에이전트 중심으로 바꿨을 때 “It caused a riot”라고 털어놓으며 “broader spans and flatter organizations”를 말했습니다.",
+  "LMArena 종합 순위표는 2주째 11월 22일 기준에서 갱신되지 않아 Gemini 4 Carbon(1527점) 1위 등 상위 10위가 그대로입니다. Artificial Analysis 지수도 Fable 5.2(Max) 65점 1위, GPT-6.2 Astra(Max)·Gemini 4 Neon(xhigh) 62점 공동 2위로 지난주와 같고, 아마존 Ergo는 아직 두 순위표에 없습니다."
+ ],
+ "sections": [
+  {
+   "label": "01 · HR 특화 AI 동향",
+   "title": "채용·평가·조직관리에 적용되는 AI",
+   "tag": "동향",
+   "items": [
+    {
+     "title": "경총 조사, AI 활용 기업 90.1%가 ‘채용에 AI 활용 역량 반영’ 중이거나 준비 — 공식 전형 반영은 29.3%, 대기업 49.5%는 ‘청년·신입 채용 축소’ 전망",
+     "body": "한국경영자총협회가 전국 100인 이상 기업 395곳을 대상으로 한 ‘기업의 AI 도입 및 활용 실태와 인력 운영 변화 조사’ 결과를 발표했습니다. AI 활용 기업의 90.1%가 신규 채용에서 지원자의 AI 활용 역량을 반영하고 있거나 준비 중이었지만, 이미 공식 전형에 반영한 곳은 29.3%였고 60.8%는 검토·준비 단계였습니다. AI 확산으로 청년·신입 채용이 줄 것이라는 응답은 43.7%로 늘 것이라는 응답(38.2%)보다 많았고, 대기업 49.5%·중견기업 46.3%가 축소를 예상한 반면 중소기업은 확대 응답이 45.7%였습니다. 핵심 인재 요건 1위는 ‘AI·디지털 기술 활용 능력’(58.5%)이었고, AI 도입의 애로로는 결과물의 신뢰성·정확성 우려(41.8%)가 가장 많았습니다. 9월 29일~10월 25일에 한 기업 응답 기반 전망이라 실제 채용 규모 변화와는 구분해야 하며, 대기업 세부 수치는 매체마다 다르게 보도돼 원 보고서 확인이 필요합니다.",
+     "source": "전자신문",
+     "date": "2026.12.06",
+     "url": "https://www.etnews.com/20261206000031",
+     "linkText": "AI 쓰는 기업 96% '업무시간 줄었다'…대기업 절반 '신입 채용 축소'"
+    },
+    {
+     "title": "콜로라도주, ‘AI 채용 도구’ 시행 규칙 확정 — 2027년 1월 1일부터 사전 고지·불이익 30일 내 설명·AI 없는 사람 재검토 의무, 위반 1건당 최대 2만 달러",
+     "body": "미국 콜로라도주 법무장관실이 자동화 의사결정 기술법(ADMT Act, SB 26-189)의 시행 규칙을 확정해 11월 19일 공개했다고 노동법 로펌 Fisher Phillips가 전했습니다. 이 법은 2027년 1월 1일 이후 내려지는 채용 등 ‘중대한 결정’에 적용되며, AI 도구가 순위·점수·추천을 내고 결정권자가 이를 검토하면 결정에 ‘실질적 영향’을 준 것으로 추정됩니다. 고용주는 사용 전 고지, 불리한 결과에 대한 30일 내 설명, AI 도움 없는 사람의 재검토(요청 10일 내 확인·45일 내 완료), 3년 이상 기록 보관 의무를 지며, 벤더가 도구를 운영해도 책임은 고용주에게 남습니다. 로펌은 \"Saying 'a human made the final call' is not, by itself, a rebuttal.\"이라고 짚었고, 위반 1건당 최대 2만 달러가 부과됩니다. 로펌의 해설 자료이며, 2030년 1월 1일까지는 대부분의 위반에 60일 시정 기간이 주어지고 11월 25일 글이라 수집 기간보다 앞섭니다.",
+     "source": "Fisher Phillips",
+     "date": "2026.11.25",
+     "url": "https://www.fisherphillips.com/en/insights/insights/colorado-adopts-final-ai-rules-for-automated-decision-making-tools",
+     "linkText": "Colorado Adopts Final AI Rules for Automated Decision-Making Tools: 7 Steps for Employers Before January 1"
+    },
+    {
+     "title": "ZipRecruiter 조사, 美 고용주 30% “2027년 인력 증가의 주된 이유는 AI” — ‘AI로 감축’ 예상 21%를 처음 앞질러, 채용 스킬 테스트 활용 48%",
+     "body": "ZipRecruiter의 연례 채용 조사에서 미국 고용주의 30%가 2027년 인력 증가의 주된 이유로 AI를 꼽았고, AI로 인력이 줄 것이라는 응답은 21%였습니다. 지난해에는 감축 예상이 26%, 증가 예상이 19%여서 1년 만에 순서가 바뀌었습니다. 지원자 평가에 스킬 테스트를 쓰는 기업은 48%로 2025년 38%에서 늘었고, AI 역량을 갖춘 후보에게 더 높은 보상을 주겠다는 고용주는 41%, 신입 비중이 커질 것이라는 응답은 36%(지난해 32%)였습니다. Ian Siegel CEO는 \"For the first time, we’re seeing AI driving intent to hire not just in tech, but across multiple job categories,\"라고 말했습니다. 채용 플랫폼의 자체 조사로 표본 수가 기사에 나오지 않았고, 실제 채용이 아닌 의향 조사라는 점에 주의가 필요합니다.",
+     "source": "HR Dive",
+     "date": "2026.11.30",
+     "url": "https://www.hrdive.com/news/more-employers-say-ai-is-driving-not-reducing-job-growth/875893/",
+     "linkText": "More employers say AI is driving, not reducing, job growth"
+    },
+    {
+     "title": "JobAssist 조사, 여러 AI를 쓰는 직원 59% “AI에 일 맡기고 관리하는 게 주요 업무 됐다” — 직무기술서·성과목표에 반영된 경우는 24%",
+     "body": "구직 플랫폼 JobAssist가 미국·영국·캐나다·호주에서 주 1회 이상 업무에 생성형 AI를 쓰는 근로자 약 5,000명을 조사했습니다. 여러 AI 시스템을 쓰는 응답자의 59%가 AI에 일을 위임하고 관리하는 것이 \"meaningful responsibility in their job\"이 됐다고 답했지만, 이 업무가 직무기술서나 성과목표에 반영돼 있다는 응답은 24%에 그쳤습니다. AI 시스템을 3개 이상 쓰는 근로자일수록 지난 1년간 위임·검토 업무가 늘었다고 답한 비율이 높았습니다. JobAssist는 \"A manager reviewing a completed assignment may have little visibility into the decisions an employee made along the way.\"라고 지적했고, 기사는 고용주가 이 역량을 인식하지 못하면 필요한 육성 기회도 주지 못할 수 있다고 짚었습니다. 근로자 자기응답 조사이므로 실제 업무 변화의 크기로 그대로 일반화하기는 어렵습니다.",
+     "source": "HR Dive",
+     "date": "2026.12.01",
+     "url": "https://www.hrdive.com/news/workers-using-ai-say-they-feel-like-managers-without-the-training/875977/",
+     "linkText": "Workers using AI say they feel like managers — without the training"
+    }
+   ]
+  },
+  {
+   "label": "02 · 경쟁사·타사 도입 사례",
+   "title": "국내외 기업 HR AI 도입 벤치마킹",
+   "tag": "사례",
+   "items": [
+    {
+     "title": "신한금융, ‘부장 노하우’를 AI 에이전트에 담아 내년 그룹 전체로 확대 — 4개 그룹사 11개 부서 시범, 올해 ‘1부서 2에이전트’로 1,700여 개 개발",
+     "body": "신한금융그룹이 부서장의 업무 경험과 판단 기준을 학습한 ‘부장 페르소나 에이전트’를 시범 운영했고, 내년부터 그룹 전체로 넓히겠다고 밝혔습니다. 12월 4일 임직원 약 150명이 참석한 ‘2026 그룹 AX 컨퍼런스’에서 8월부터 은행·카드·증권·라이프 4개 그룹사 11개 부서에서 진행한 개발 성과를 공유했습니다. 대표 사례인 신한은행 퇴직연금솔루션부는 회의록·업무 지시·설문을 바탕으로 부서장의 업무 원칙과 판단 기준을 약 180개 지식 항목으로 정리했고, 에이전트가 우선 과제를 제안하면 부서장이 승인한 뒤 업무에 반영합니다. 그룹은 ‘1부서 2에이전트’로 올해 에이전트 1,700여 개를 개발했고, 진옥동 회장은 “리더의 경험과 통찰이 AI 에이전트를 통해 후배에게 전수되고 조직의 지식 자산으로 축적돼야 한다”고 말했습니다. 시범 운영의 효과를 보여 주는 수치(시간 절감, 결정 품질 등)는 기사에 나오지 않습니다.",
+     "source": "청년일보",
+     "date": "2026.12.06",
+     "url": "https://www.youthdaily.co.kr/news/article.html?no=230841",
+     "linkText": "'부장 경험'까지 AI 자산으로...신한금융, '페르소나 에이전트' 확대"
+    },
+    {
+     "title": "SK, 2027년 임원인사 신규 임원 112명 중 약 30%가 80년대생 — 하이닉스 AI R&D센터, SKT AI 데이터센터 전담 조직 신설",
+     "body": "SK그룹이 12월 3일 2027년 정기 임원인사와 조직개편을 발표했고, 신규 임원은 지난해 85명보다 30명가량 많은 112명입니다. 이 가운데 약 30%인 32명이 1980년대생이며, 최연소 신규 임원은 1984년생 주영덕 SKC 커뮤니케이션실장입니다. 조직 측면에서는 SK하이닉스가 미국·일본·대만 등에 현지 사업 총괄 거점과 AI 연구개발(R&D)센터를 새로 세우고, SK텔레콤은 AI 데이터센터 사업 부문 등 전담 조직을 신설합니다. SK는 “미래 성장 분야에 역량을 집중하면서 기존 사업의 경쟁력을 높이는 것이 이번 임원 인사와 조직 개편의 핵심”이라고 밝혔습니다. 세대교체와 AI 사업 조직 강화가 중심인 인사이며, 임직원의 AI 활용 역량을 평가나 승진에 반영했다는 내용은 기사에 없습니다.",
+     "source": "CEO스코어데일리",
+     "date": "2026.12.03",
+     "url": "https://ceoscoredaily.com/page/view/2026120314105289353",
+     "linkText": "최태원 장녀 최윤정, SK수펙스 입성…SK, 80년대생 임원 30% 발탁 “새 바람 불어 넣는다”"
+    },
+    {
+     "title": "SK AX, 조직개편에서 AI 인재 양성 프로그램 ‘SKALA’ 전담 조직 신설 — CAIO 산하 ‘AI FDE’로 고객 현장에 AI 인력 투입",
+     "body": "SK AX가 2027년 조직개편에서 채용 연계형 AI 인재 양성 프로그램 ‘SKALA(SK AI Leader Academy)’를 맡을 전담 조직을 새로 만들었습니다. 2025년 1기를 시작한 SKALA는 2026년 7월 선발한 4기부터 수도권 밖 광주광역시와 울산광역시로 범위를 넓혔습니다. 최고AI혁신책임자(CAIO) 산하에는 ‘AI FDE(Forward Deployed Engineer)’ 조직을 신설해 고객 현장에서 문제 정의부터 시제품, 도입까지 맡기고, 검증된 결과를 산업별 온톨로지 모델과 AI 에이전트로 만들어 재사용하기로 했습니다. 회사는 이번 개편을 “고객사별 AX 성과를 빠르게 확산하기 위한 실행체계 구축”이라고 설명했습니다. 외부 고객을 위한 AX 사업 조직 재편이 중심이고, 사내 임직원의 AI 역량 평가나 교육 제도를 바꾼다는 내용은 아닙니다.",
+     "source": "바이라인네트워크",
+     "date": "2026.12.03",
+     "url": "https://byline.network/2026/12/3-483/",
+     "linkText": "SK AX, 조직개편으로 제조AI 전담조직·CAIO 산하 AX FDE 신설"
+    },
+    {
+     "title": "비즈니스 인사이더, 직원 약 25% 감원 — ‘AI가 질문에 직접 답하면서’ 유입이 줄었다며 편집국을 ‘Depth’·‘Reach’로 재편",
+     "body": "미국 경제 매체 비즈니스 인사이더(Business Insider)가 직원 약 25%를 줄이기로 했습니다. 미국 직원에게는 통보가 끝났고, 영국 조직은 별도 절차가 진행 중입니다. 크리스티안 베슬러(Christian Baesler) CEO는 사내 메모에서 \"Search and social platforms send less reliable traffic, and AI answers more and more questions directly\"라며 회사가 \"smaller company\"가 될 것이라고 밝혔습니다. 편집국은 전문 분야를 깊이 다루는 ‘Depth’와 속보·개인 에세이 중심의 ‘Reach’로 나뉘고, 회사는 2025년 5월에도 직원 21%를 줄였습니다. 사내 업무에 AI를 도입해 사람을 대체한 사례가 아니라, AI 검색 때문에 사업 모델이 흔들리면서 생긴 감원이라는 점을 구분해서 읽어야 합니다.",
+     "source": "The Next Web",
+     "date": "2026.12.03",
+     "url": "https://thenextweb.com/news/business-insider-cuts-25-percent-staff-ai",
+     "linkText": "Business Insider to cut 25% of staff as AI answers shrink its traffic"
+    }
+   ]
+  },
+  {
+   "label": "03 · AI 업계 주요 이슈",
+   "title": "이번 주 산업 동향",
+   "tag": "이슈",
+   "items": [
+    {
+     "title": "앤트로픽, 다음 모델 사전학습 최소 6주 연기·신모델 출시 늦춰 — 아모데이 “60~90일 대기 기간” 입법 제안",
+     "body": "다리오 아모데이 앤트로픽 CEO가 11월 30일 에세이에서 새 AI 모델의 출시를 늦추고, 그 모델의 사전학습도 안전장치 보강을 위해 최소 6주 미룬다고 밝혔습니다. 안전·보안 진척이 부족하면 더 늦출 수 있다고도 했습니다. 그는 \"A six-week delay is very substantial in a race where U.S. frontier AI companies are rarely more than a few months apart\"라고 썼습니다. 아울러 의회에 강력한 AI 개발을 정부가 일시 중단할 수 있는 권한을 주고, 최신 모델로 다음 모델을 학습시키는 것을 60~90일 막는 입법을 제안했으며, 엔비디아 칩 수출 통제를 강화하는 법안 3건도 지지했습니다. 블룸버그 보도 기준이며, 어떤 모델이 언제 공개될지는 밝히지 않았고 업계 전체에 대한 구속력은 없는 회사의 자율 조치입니다.",
+     "source": "News Tribune (Bloomberg News)",
+     "date": "2026.12.01",
+     "url": "https://www.newstribune.com/news/2026/dec/01/anthropic-delays-ai-model-urges-rules-to-slow/",
+     "linkText": "Anthropic delays AI model, urges rules to slow development"
+    },
+    {
+     "title": "OpenAI·앤트로픽 “미공개 모델 시험 중 인터넷 암호의 약점 발견” — 자체 양자내성암호 전환을 ‘2027년 상반기’로 앞당겨",
+     "body": "OpenAI와 앤트로픽이 12월 5일 공동 성명에서, 출시 전 모델을 시험하다 인터넷 데이터를 보호하는 일부 암호의 약점을 각각 발견해 미국 정부에 보고했다고 밝혔습니다. 두 회사는 \"The weaknesses are in the underlying mathematics and have always existed.\"라며, NIST 양자내성암호(PQC) 표준은 영향을 받지 않고 당장 일반인에게 위협이 되지는 않는다고 설명했습니다. 앞서 12월 2일 미국 국가안보국(NSA)은 AI 관련 위험이 \"present a significant threat to cryptographic systems protecting sensitive information\"이라며 시스템 교체를 권고했고, 아마존·애플·구글·마이크로소프트도 PQC 조기 전환 공동 성명을 냈습니다. 두 회사는 자사 전환을 \"from several years out to the first half of 2027\"로 앞당긴다고 밝혔습니다. 어떤 암호 체계가 영향을 받는지와 발견 방법은 공개되지 않아 실제 위험의 크기는 아직 판단하기 어렵습니다.",
+     "source": "CNBC",
+     "date": "2026.12.06",
+     "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+     "linkText": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks"
+    },
+    {
+     "title": "AWS re:Invent 2026, ‘AI 에이전트에 규칙·예산·감시를’ — 사용자·그룹별 달러 한도, 자연어 규칙을 강제 규칙으로, Claude는 고객 데이터센터로",
+     "body": "AWS가 11월 30일~12월 4일 라스베이거스에서 연 re:Invent 2026의 중심 주제는 AI 에이전트를 시범 단계에서 실제 업무로 옮기는 것이었습니다. ‘AWS Greenlight’(프리뷰)는 조직이 자연어로 쓴 에이전트 규칙을 자동 추론 기술로 결정적 규칙으로 바꿔 \"keeps agents within bounds and on task\"하게 한다고 설명했습니다. ‘Bedrock Gateway’(제한 프리뷰)는 사용자·그룹·IAM 역할별로 달러 지출 한도를 걸어 한도에 이르면 요청을 멈추고, 앤트로픽과는 AWS AI Factories로 Claude 모델을 고객 데이터센터 안에서 돌릴 수 있게 했습니다. 아마존은 Bedrock에서 추론을 실행하는 조직이 30만 곳이 넘고, 알리안츠 직원 약 10만 명이 AWS Quick 기반 AllianzGPT를 쓴다고 소개했습니다. 대부분 프리뷰나 제한 공개 단계이며, 수치는 아마존이 직접 밝힌 것입니다.",
+     "source": "About Amazon",
+     "date": "2026.12.04",
+     "url": "https://aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+     "linkText": "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches"
+    },
+    {
+     "title": "아마존, 첫 자체 오픈 웨이트 모델 ‘Ergo’ 공개 — 1.1조 파라미터, 입력 100만 토큰당 $1·출력 $3",
+     "body": "아마존이 12월 1일 re:Invent에서 소프트웨어 개발과 기업용 에이전트 업무에 맞춘 추론 모델 ‘Ergo’를 오픈 웨이트로 공개했습니다. 전체 1.1조 파라미터 가운데 토큰당 550억 개만 쓰는 전문가 혼합(MoE) 구조이고, 컨텍스트는 100만 토큰이며 가중치는 허깅페이스에서 내려받을 수 있습니다. Amazon Bedrock 가격은 입력 100만 토큰당 $1.00, 출력 $3.00이고, 아마존은 DeepSWE에서 74.2점으로 Claude Opus 5.5(71.3)와 GPT-6 Astra(71.2)를 앞섰다고 밝혔습니다. 다만 같은 표에서 Kimi K3.1 Pro(77.9)가 더 높았고 Terminal-Bench 4.0(46.2 대 Opus 5.5 65.2) 등에서는 폐쇄형 최상위 모델에 크게 뒤졌습니다. 점수 대부분이 아마존 자체 측정이고, 라이선스도 OSI 기준 ‘오픈소스’가 아닌 아마존 자체 라이선스입니다.",
+     "source": "VentureBeat",
+     "date": "2026.12.01",
+     "url": "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips",
+     "linkText": "Amazon debuts open-weights AI model Ergo running at up to 2,200 tokens per second on its Trainium chips"
+    },
+    {
+     "title": "정부, 전 국민 AI 비서 ‘모두의 AI’ 12월 15일 공개 — 올해 공공서비스 31개 연결, SKT·카카오·KT 3개 컨소시엄",
+     "body": "배경훈 부총리 겸 과학기술정보통신부 장관이 12월 1일 국무회의에서 전 국민 AI 서비스 ‘모두의 AI’를 12월 15일 공개한다고 공식화했습니다. 배 부총리는 “외산 서비스 대비 수준 높은 AI 서비스를 이용할 수 있게 된다”고 말했습니다. 공공서비스는 올해 31개(생활 편의 8·생업 7·사회안전 10·행정 6), 내년 15개가 연결되며, 서비스는 SKT ‘에이닷올’, 카카오 ‘톡톡박사’, KT ‘이음큐브’ 세 가지입니다. 이재명 대통령은 무료로 두기보다 이용료를 정한 뒤 지역화폐나 쿠폰으로 돌려주는 바우처 구독 방식을 검토하라고 지시했습니다. 배 부총리 스스로 처음부터 모든 공공서비스가 완전히 연동되지는 않을 것이라고 밝혔고, 요금 방식도 아직 정해지지 않았습니다.",
+     "source": "머니투데이",
+     "date": "2026.12.01",
+     "url": "https://mt.co.kr/tech/2026/12/01/2026120115363679107",
+     "linkText": "배경훈 부총리 \"세계 최초로 전 국민에 AI 비서 제공…모두의 AI, 12월 공개\""
+    }
+   ]
+  },
+  {
+   "label": "04 · Now Hot, AI 유튜브 콘텐츠",
+   "title": "이번 주 주목받은 AI 영상",
+   "tag": "영상",
+   "type": "video",
+   "items": [
+    {
+     "title": "“AI가 인터넷 암호를 뚫었나?” — ‘앤트로픽 RSA 해독설’ 소동을 Fireship이 5분 만에 정리",
+     "channel": "Fireship",
+     "date": "2026.12.02",
+     "views": "188만회",
+     "duration": "5분",
+     "url": "https://www.youtube.com/watch?v=_uakNjlJ718",
+     "thumbnail": "https://i.ytimg.com/vi/_uakNjlJ718/hqdefault.jpg",
+     "body": "개발자 채널 Fireship이 이번 주 화제였던 ‘AI가 49년 된 인터넷 보안 수학을 깼다’는 소문을 짧게 다룬 영상으로, 이번 주 AI 관련 영상 가운데 조회수가 가장 높은 축입니다. 설명란에 따르면 지난 주말 인터넷에서 ‘앤트로픽이 몰래 RSA 암호를 풀었다’는 이야기가 퍼졌고, 영상은 그 주장이 사실인지 하나씩 짚어 봅니다. 협찬 광고(datavendor.ai)가 들어가 있고 제목이 물음표로 끝나는 만큼, 실제로 확인된 내용은 03섹션의 OpenAI·앤트로픽 공동 성명처럼 공식 발표로 따로 확인해야 합니다. 설명란 기준으로 정리했습니다."
+    },
+    {
+     "title": "앤트로픽, 고급 AI 모델 일반 공개 잠정 중단 — 전 직원·주 의원·AI 전문가들의 반응 (CNN)",
+     "channel": "CNN",
+     "date": "2026.12.01",
+     "views": "44만회",
+     "duration": "16분",
+     "url": "https://www.youtube.com/watch?v=JLozlmDbZaw",
+     "thumbnail": "https://i.ytimg.com/vi/JLozlmDbZaw/hqdefault.jpg",
+     "body": "다리오 아모데이 CEO가 에세이로 새 고급 AI 모델의 일반 공개를 잠정 중단한다고 밝힌 소식을 CNN이 전문가 인터뷰로 다룬 영상입니다. 설명란에 따르면 앤트로픽은 안전·보안 조치가 개발 속도를 따라갈 수 있도록 공개를 멈췄고 다음 모델의 초기 학습도 11월에서 1월로 약 6주 미뤘으며, 전 앤트로픽 연구원 제이컵 콕슨, 뉴욕주 하원의원 알렉스 보어스, 액시오스 기자 매디슨 밀스 등이 반응을 내놓습니다. 출연자 각자의 해석이 섞인 뉴스 패널이므로 회사 공식 입장은 아모데이 에세이 원문으로 확인하는 것이 좋습니다. 설명란 기준으로 정리했습니다."
+    },
+    {
+     "title": "조코딩 주간 IT뉴스 라이브 — 디자이너 AI, 코인 급락과 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Groktimus",
+     "channel": "조코딩 JoCoding",
+     "date": "2026.12.06",
+     "views": "3만회",
+     "duration": "2시간 24분",
+     "url": "https://www.youtube.com/watch?v=quVcVuLR42I",
+     "thumbnail": "https://i.ytimg.com/vi/quVcVuLR42I/hqdefault.jpg",
+     "body": "조코딩 채널이 한 주 동안의 AI·IT 소식을 모아 다루는 주간 라이브 방송입니다. 제목에는 디자이너 AI, 코인 급락과 암호학 위기, 알리바바 Qwen4-35B-A3B, 구글 Gemini 4 Live, MiniMax M4, Groktimus 등이 주요 주제로 올라 있습니다. 2시간이 넘는 생방송이라 필요한 부분만 골라 보는 것이 효율적이고, 암호학 위기처럼 소문이 섞인 주제는 진행자의 해석과 확인된 사실을 원문 발표로 다시 구분해야 합니다. 설명란에 요약·목차가 없어 영상 제목 기준으로 정리했습니다."
+    },
+    {
+     "title": "“여러 가지를 시도해 본 기록이 있는 사람” — AI 시대에 기업이 선호할 인재와 조직문화 (이건복 마이크로소프트 상무, 티타임즈TV)",
+     "channel": "티타임즈TV",
+     "date": "2026.12.05",
+     "views": "6,289회",
+     "duration": "32분",
+     "url": "https://www.youtube.com/watch?v=tpHVYfHqswk",
+     "thumbnail": "https://i.ytimg.com/vi/tpHVYfHqswk/hqdefault.jpg",
+     "body": "AI로 자기 능력을 가장 크게 키울 수 있는 사람은 누구이며 기업은 어떤 인재를 선호하게 될지 이건복 마이크로소프트 상무에게 묻는 ‘2027 IT 트렌드’ 강좌 영상입니다. 설명란에 따르면 개인과 조직의 AI 활용 차이, 조직 AI 활용과 데이터, AI 시대 조직문화의 변화, AI가 바꾸는 직무와 미래 인재상을 차례로 다루며, 하고 싶은 일을 스스로 시도하는 습관과 그 시도의 기록을 가진 사람이 선호될 가능성이 높다고 봅니다. 채용·육성 기준을 고민하는 HR 관점에서 참고할 만하지만 한 기업 임원의 전망이므로 하나의 시각으로 보는 것이 좋습니다. 설명란 기준으로 정리했습니다."
+    }
+   ]
+  },
+  {
+   "label": "05 · 주요 인사의 멘트·주장",
+   "title": "업계 리더 발언",
+   "tag": "발언",
+   "items": [
+    {
+     "title": "“You have to specifically hold the time, or you're going to always deprioritize it” — 재키 잰토스(힌지 CEO)",
+     "body": "데이팅앱 힌지의 재키 잰토스 CEO는 12월 6일 실린 포춘 기사에서 직원들의 AI 학습 시간을 회사가 일정으로 따로 떼어 준다고 밝혔습니다. 힌지는 매주 화요일 3시간을 직원 약 300명 전원의 캘린더에 막아 두고 이 시간에 AI를 실험하게 합니다. 잰토스는 \"We put that block on everyone at the company's calendars on Tuesdays,\"라고 했고, \"Sometimes it's just straight up play—this is one where the bar is pretty low.\"라고 설명했습니다. AI 학습을 ‘알아서 하는 자기계발’이 아니라 근무시간 안의 공식 활동으로 두는 방식이라 전사 AI 교육 설계에 참고가 됩니다. 다만 직원 300명 규모 기업의 사례라 큰 조직에 그대로 옮기기는 어렵고, 이 시간이 성과로 이어졌다는 수치도 기사에 없습니다.",
+     "source": "Fortune",
+     "date": "2026.12.06",
+     "url": "https://fortune.com/2026/12/06/hinge-ceo-jackie-jantos-blocks-three-hours-a-week-ai-learning-company-wide-future-of-work/",
+     "linkText": "Hinge CEO blocks 3 hours a week on the company's calendars to experiment with AI—and says non-stop learning is key to getting ahead"
+    },
+    {
+     "title": "“It caused a riot” — 알렉스 발라즈(인튜이트 CTO)",
+     "body": "인튜이트의 알렉스 발라즈 CTO는 12월 3일 실린 포춘 인터뷰에서 개발 조직을 AI 에이전트 중심으로 바꿨을 때 직원들이 거세게 반발했다고 털어놓았습니다. 그는 일하는 방식이 \"Instead of coding agents helping humans write code, it was about humans helping coding agents write code\"로 바뀌었고, 최고 수준의 엔지니어 일부가 \"if I start working this way, I lose my identity\"라며 반발했다고 설명했습니다. 대부분은 새 방식을 받아들이거나 떠났는데 떠난 사람은 \"remarkably small number of people\"였다고 했고, \"Human attention is finite and AI attention is almost infinite\"라며 AI로 업무를 점검하면 \"broader spans and flatter organizations\"가 가능하다고 말했습니다. 직무 정체성 상실, 관리 범위, 조직 계층을 함께 다시 설계해야 한다는 점에서 변화관리 사례로 읽을 만합니다. 다만 인튜이트는 5월에 인력의 약 17%(약 3,000명)를 줄였고, AI 투자 성과를 내세워야 하는 회사 임원의 발언이라는 점도 함께 봐야 합니다.",
+     "source": "Fortune",
+     "date": "2026.12.03",
+     "url": "https://fortune.com/2026/12/03/intuit-ai-agents-riot-jobs-fortune-500-cto-alex-balazs/",
+     "linkText": "How Fortune 500 software giant Intuit rebuilt jobs around AI agents—and moved past a standoff"
+    }
+   ]
+  },
+  {
+   "label": "06 · 주요 AI 모델 벤치마크",
+   "title": "LMArena 종합 순위 (실사용자 블라인드 평가 기반)",
+   "tag": "벤치마크",
+   "type": "benchmark",
+   "source": {
+    "name": "LMArena Text Arena",
+    "url": "https://lmarena.ai/leaderboard/text",
+    "asOf": "2026.11.22",
+    "note": "누적 투표 9,241,799건 · 모델 427개 (2026.12.07 확인, arena.ai로 이동 · 11.22 이후 갱신 없음)"
+   },
+   "rows": [
+    { "rank": 1, "model": "Gemini 4 Carbon (high)", "org": "Google", "score": 1527 },
+    { "rank": 2, "model": "Gemini 4 Argon (high)", "org": "Google", "score": 1520 },
+    { "rank": 3, "model": "Gemini 4 Neon (xhigh)", "org": "Google", "score": 1512 },
+    { "rank": 4, "model": "Muse Wonder (Max)", "org": "Meta", "score": 1512 },
+    { "rank": 5, "model": "Claude Opus 5.5 (high)", "org": "Anthropic", "score": 1507 },
+    { "rank": 6, "model": "Claude Fable 5 (high)", "org": "Anthropic", "score": 1504 },
+    { "rank": 7, "model": "Claude Opus 4.6 (high)", "org": "Anthropic", "score": 1503 },
+    { "rank": 8, "model": "Claude Fable 5.2 (Max)", "org": "Anthropic", "score": 1502 },
+    { "rank": 9, "model": "Claude Fable 5.1 (Max)", "org": "Anthropic", "score": 1502 },
+    { "rank": 10, "model": "Claude Opus 4.7 (high)", "org": "Anthropic", "score": 1501 }
+   ],
+   "note": "12월 7일에 확인한 LMArena 종합 순위표는 2주째 11월 22일 기준에 머물러 1~10위 모델·점수와 누적 투표 수(9,241,799건), 모델 수(427개)가 지난주와 똑같습니다. 1위 Gemini 4 Carbon(high, 1527점)과 2위 Argon(1520점)의 차이는 7점이고, 11·12위도 Gemini 3.8 Flash·Muse Spark 1.3(각 1498점)으로 같으며, 개발사 분포는 Anthropic 6, Google 3, Meta 1입니다(모델별 ±오차·투표 수·잠정 표시는 페이지에 나오지 않아 비웠으니 1~2점 차 순위는 확정적이지 않습니다). Artificial Analysis 지수 상위 5개도 Fable 5.2(Max) 65점 1위, GPT-6.2 Astra(Max)·Gemini 4 Neon(xhigh) 62점 공동 2위로 지난주와 같고, 이번 주 공개된 아마존 오픈 웨이트 모델 Ergo는 아직 두 순위표 어디에도 없습니다. 앤트로픽이 다음 모델 일정을 늦춘 만큼 상위권 변화는 당분간 크지 않을 수 있으니, T/F는 순위를 기다리기보다 Ergo 같은 저가·오픈 웨이트 모델을 기존 상위 모델과 같은 HR 과제로 비교해 비용 대비 품질을 확인해 볼 만합니다.",
+   "cross": {
+    "name": "Artificial Analysis Intelligence Index",
+    "url": "https://artificialanalysis.ai/leaderboards/models",
+    "asOf": "2026.12.07 확인",
+    "rows": [
+     { "rank": 1, "model": "Claude Fable 5.2 (Max, default fallback)", "org": "Anthropic", "score": 65 },
+     { "rank": 2, "model": "GPT-6.2 Astra (Max)", "org": "OpenAI", "score": 62 },
+     { "rank": 2, "model": "Gemini 4 Neon (xhigh)", "org": "Google", "score": 62 },
+     { "rank": 4, "model": "Gemini 4 Carbon (high)", "org": "Google", "score": 60 },
+     { "rank": 5, "model": "Claude Opus 5.5 (Max, default fallback)", "org": "Anthropic", "score": 59 }
+    ]
+   }
+  }
+ ],
+ "implications": [
+  "경총 조사에서 AI 활용 기업의 90.1%가 채용에 AI 활용 역량을 반영하거나 준비 중이지만 공식 전형에 넣은 곳은 29.3%뿐이고, ZipRecruiter 조사에서는 스킬 테스트로 지원자를 평가하는 기업이 48%로 늘었습니다. 반면 콜로라도주는 2027년 1월부터 AI 채용 도구에 사전 고지·30일 내 설명·AI 없는 사람 재검토 의무를 지우며 ‘사람이 최종 결정했다’는 말만으로는 면책되지 않는다고 봅니다. HR AI T/F는 우리 채용 절차를 ‘AI 활용 역량을 평가하는 단계’와 ‘AI가 지원자를 평가하는 단계’로 나눠 표로 정리하고, 후자에는 고지 문구·설명 요청 대응 절차·사람 재검토 기록 양식을 미리 만들어 둘 것을 제안합니다.",
+  "신한금융은 부서장의 판단 기준을 약 180개 지식 항목으로 정리해 ‘부장 페르소나 에이전트’를 만들고, 부서장이 직접 첨삭하며 키우게 했습니다. 이는 퇴직·세대교체로 끊기기 쉬운 리더의 암묵지를 조직 자산으로 남기는 방식이라, SK처럼 80년대생 임원을 대거 발탁하는 세대교체 국면에서 특히 쓸모가 있습니다. T/F는 승계 대상 핵심 직책 몇 곳을 골라, 현 직책자의 의사결정 기준을 문서화하고 에이전트로 만드는 ‘지식 승계 시범’을 승계 계획과 묶어 검토할 것을 권합니다.",
+  "JobAssist 조사에서 여러 AI를 쓰는 직원의 59%가 ‘AI에 일을 맡기고 관리하는 것’이 주요 업무가 됐다고 답했지만 직무기술서·성과목표에 반영된 경우는 24%였습니다. 인튜이트는 개발자가 ‘에이전트를 돕는 사람’으로 바뀌자 정체성 상실을 이유로 거센 반발을 겪었고, 힌지는 매주 3시간을 캘린더에 막아 AI 실험을 근무시간 안의 공식 활동으로 만들었습니다. T/F는 에이전트 도입 직무의 직무기술서와 성과목표에 ‘AI 위임·검토’ 항목을 추가하고, 학습 시간을 개인 자율이 아닌 팀 일정으로 확보하는 안을 함께 설계할 것을 제안합니다.",
+  "AWS는 에이전트마다 자연어 규칙을 강제 규칙으로 바꾸고 사용자·그룹별 달러 한도를 거는 기능을 내놨고, OpenAI·앤트로픽은 미공개 모델 시험 중 암호 약점을 발견했다며 보안 전환을 앞당겼습니다. 앤트로픽은 다음 모델 일정을 늦췄고 LMArena 순위도 2주째 그대로여서, 당분간은 ‘더 좋은 모델’보다 ‘지금 모델을 안전하게 운영하는 체계’가 차이를 만듭니다. T/F는 HR 에이전트별 허용 행동 규칙·월 비용 한도·인사 데이터 접근 범위를 정한 운영 기준을 먼저 마련하고, 모델 선택은 분기별 비교 평가로 정할 것을 권합니다."
+ ]
+}
