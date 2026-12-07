@@ -17,7 +17,7 @@ Gemini 는 구독 로그인 대신 **무료 API 키**로 쓴다. Gemini CLI 가 
 - 지시문에 들어갈 것: 목표, 대상 파일, 제약(건드리지 말 것), 완료 기준.
 - Codex 결과는 그대로 믿지 않는다. Claude 가 `git diff` 와 실행 결과로 확인한 뒤에만 사용자에게 보고한다.
 - Gemini 호출: `scripts/ask-gemini.sh "지시문"`. 자료는 stdin 으로 넘긴다(`cat 파일 | scripts/ask-gemini.sh "요약"`).
-- **Gemini 는 무료 한도 안에서만 쓴다.** 기본 모델은 `gemini-3.5-flash-lite` 다. 429(한도 초과)가 나면 재시도하지 않고 Claude 가 직접 처리한다. 하루 호출 상한은 50회(`GEMINI_MAX_CALLS`)다. 유료 모델이나 결제 설정은 쓰지 않는다.
+- **Gemini 는 무료 한도 안에서만 쓴다.** 기본은 `gemini-3.5-flash`, 한도 초과(429)나 과부하(503)면 `gemini-3.5-flash-lite` 로 자동 전환한다. 둘 다 차면 재시도하지 않고 Claude 가 직접 처리한다. Gemini 4 Neon·Carbon 은 무료 한도가 0이라 쓰지 않는다. 하루 호출 상한은 50회(`GEMINI_MAX_CALLS`)다. 유료 모델이나 결제 설정은 쓰지 않는다.
 - Gemini 에는 회사 내부 자료나 개인정보를 보내지 않는다. 무료 등급에서는 입력이 Google 의 모델 개선에 쓰일 수 있다.
 - 커밋과 푸시는 Claude 만 한다.
 - 보고는 두괄식으로 한다. 결론을 먼저, Codex 에게 맡긴 범위와 검수 결과는 그 뒤에 적는다.
