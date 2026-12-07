@@ -13,5 +13,5 @@ if [[ ! -f "$HOME/.codex/auth.json" ]]; then
 fi
 root="$(git rev-parse --show-toplevel 2>/dev/null || pwd)"
 out="$(mktemp)"
-codex exec --skip-git-repo-check -s "$mode" -C "$root" -o "$out" "$1" > /tmp/codex-last.log 2>&1
+codex exec --skip-git-repo-check -s "$mode" -C "$root" -o "$out" "$1" < /dev/null > /tmp/codex-last.log 2>&1
 cat "$out"; rm -f "$out"
