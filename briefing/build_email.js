@@ -91,6 +91,104 @@ function buildBriefingEmail(d, opts = {}) {
     return [...map.entries()].filter(([k]) => k > cutoff).sort((a, b) => (a[0] < b[0] ? 1 : -1)).map(([date, data]) => ({ date, data }));
   })();
 
+  const PWA_CSS = `
+:root {
+  --page:#f4f6fa; --surface:#fff; --subtle:#f7f9fc; --accent-surface:#e7edfb;
+  --button:#265ce0; --chip:transparent;
+}
+body { background:var(--page) }
+html { scroll-padding-top:var(--section-offset,100px) }
+.topbar { position:sticky;top:0;z-index:20 }
+.topbar,.edition,.article,.video,.bench,.archive,.archive-tabs button.on,.arc-search { background:var(--surface) }
+.article p,.video p,.bench-note,.nav-label,.count,.archive-head,.archive-foot,.arc-month,.bench th,nav span { color:var(--muted) }
+.brandmark,.arc-item em { background:var(--button) }
+.sidebar nav .summary-link:not([aria-current]):not(:hover) { background:var(--chip);color:inherit;font-weight:400 }
+.sidebar nav a[aria-current],.sidebar nav a:hover,.arc-item:hover,.arc-item.on,.section-no,.video .thumb,.bench .bar { background:var(--accent-surface) }
+.sidebar nav a[aria-current] { color:var(--blue);font-weight:800;box-shadow:inset 0 0 0 1px currentColor }
+.archive-tabs button,.archive-foot,.bench th { background:var(--subtle) }
+.arc-search { color:var(--ink) }
+.bench td { border-color:var(--line) }
+.bench tr.top td { background:var(--subtle) }
+.reading-progress { position:absolute;inset:0 0 auto;height:3px;pointer-events:none }
+.reading-progress span { display:block;height:100%;background:var(--blue);transform:scaleX(0);transform-origin:left }
+.floating-top { display:none }
+@media (min-width:1001px) {
+  .sidebar { top:100px;max-height:calc(100vh - 110px) }
+}
+@media (max-width:1000px) {
+  .sidebar nav { --chip:var(--surface) }
+  .sidebar nav a { background:var(--chip) }
+}
+@media (max-width:760px) {
+  :root {
+    --topbar-height:calc(48px + env(safe-area-inset-top));
+    --gutter-left:max(16px,env(safe-area-inset-left));
+    --gutter-right:max(16px,env(safe-area-inset-right));
+  }
+  html { scroll-padding-top:var(--section-offset,calc(var(--topbar-height) + 52px)) }
+  body { padding-top:0 }
+  .topbar { height:var(--topbar-height);padding:env(safe-area-inset-top) var(--gutter-right) 0 var(--gutter-left) }
+  .topbar small { display:none }
+  .brandmark { padding:6px 8px }
+  .shell { padding:14px var(--gutter-right) 24px var(--gutter-left) }
+  .hero { display:block;margin-bottom:10px }
+  .hero .eyebrow { margin-bottom:5px }
+  h1 { font-size:clamp(23px,5.8vw,30px);letter-spacing:-1px }
+  .hero p { font-size:12px;margin-top:5px;line-height:1.45 }
+  .edition { margin-top:10px;gap:10px;padding:8px 12px }
+  .edition div { flex:1;min-width:0 }
+  .edition div+div { padding-left:10px }
+  .edition strong { font-size:18px }
+  .edition span { margin-top:2px }
+  .layout { gap:8px }
+  .sidebar { display:contents }
+  .sidebar nav {
+    position:sticky;top:var(--topbar-height);z-index:10;align-self:start;
+    min-width:0;margin:0 calc(-1 * var(--gutter-right)) 0 calc(-1 * var(--gutter-left));
+    padding:3px var(--gutter-right) 5px var(--gutter-left);background:var(--page);
+  }
+  .sidebar nav a { margin:0;font-size:11px }
+  .sidebar nav span { display:none }
+  .archive { margin:0 }
+  .summary { padding:18px 20px }
+  .summary .numbered { margin-top:12px }
+  .summary .numbered li { padding:12px 0 }
+  .floating-top:not([hidden]) {
+    display:block;position:fixed;z-index:15;
+    right:calc(12px + env(safe-area-inset-right));bottom:calc(12px + env(safe-area-inset-bottom));
+    min-height:44px;padding:0 14px;border:1px solid var(--surface);border-radius:24px;
+    background:var(--button);color:#fff;font:inherit;font-size:12px;font-weight:700;cursor:pointer;
+    box-shadow:0 2px 10px #0003;
+  }
+}
+@media screen and (prefers-color-scheme:dark) {
+  :root {
+    color-scheme:dark;
+    --ink:#e8eef9; --muted:#b7c4d8; --blue:#9dbbff; --line:#3a4b64;
+    --page:#101825; --surface:#192536; --subtle:#202f44; --accent-surface:#293f64;
+  }
+  .summary { background:#1b3052 }
+  .implications { background:var(--subtle);border-color:var(--line) }
+  .implications .numbered li { border-color:var(--line) }
+  .viewing-banner.show { background:#382b16;border-color:#705727;color:#ffdc95 }
+  .badge { background:#263e68;color:#bfd2ff }
+  .badge-2 { background:#204333;color:#a5eac4 }
+  .badge-3,.bench .prelim { background:#483619;color:#ffda96 }
+  .badge-4 { background:#4c2932;color:#ffc0ca }
+  .badge-5 { background:#3c3056;color:#e1c8ff }
+  .badge-6 { background:#1c4443;color:#a8ebe2 }
+}
+@media (prefers-reduced-motion:reduce) {
+  .video { transition:none }
+  .flash { animation:none }
+}
+@media print {
+  body { background:#fff }
+  .reading-progress,.floating-top,.sidebar nav { display:none!important }
+  .summary { padding:30px 32px }
+}
+`;
+
   if (opts.standalone) {
     const r = renderWeb(d);
     const archiveJson = JSON.stringify(archiveList).replace(/</g, '\\u003c');
@@ -101,7 +199,70 @@ function buildBriefingEmail(d, opts = {}) {
   var renderWeb = ${renderWeb.toString()};
   var $ = function(id){ return document.getElementById(id); };
   var esc = function(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); };
-  var current = LATEST;
+  var current = LATEST;${opts.pwa ? `
+  var nav = $('nav-root');
+  var topbar = document.querySelector('.topbar');
+  var progress = document.querySelector('.reading-progress span');
+  var floatingTop = $('floating-top');
+  var mobile = matchMedia('(max-width:760px)');
+  var dark = matchMedia('(prefers-color-scheme: dark)');
+  var root = document.documentElement;
+  var sections, activeLink, scrollFrame;
+
+  function updateTheme() {
+    document.querySelector('meta[name="theme-color"]').content = dark.matches ? '#192536' : '#16263b';
+  }
+  function activateSection(readingLine, atBottom) {
+    var active = sections[0];
+    sections.forEach(function(section) {
+      if (section.target.getBoundingClientRect().top <= readingLine + 1) active = section;
+    });
+    if (atBottom) active = sections[sections.length - 1];
+    if (!active || active.link === activeLink) return;
+    if (activeLink) activeLink.removeAttribute('aria-current');
+    activeLink = active.link;
+    activeLink.setAttribute('aria-current', 'location');
+    if (!mobile.matches) return;
+    var chip = activeLink.getBoundingClientRect();
+    var strip = nav.getBoundingClientRect();
+    if (strip.bottom <= innerHeight && (chip.left < strip.left || chip.right > strip.right)) {
+      nav.scrollLeft += (chip.left + chip.right - strip.left - strip.right) / 2;
+    }
+  }
+  function connectSections() {
+    sections = Array.from(nav.querySelectorAll('a')).map(function(link) {
+      return {link:link, target:$(link.hash.slice(1))};
+    });
+    updateReading();
+  }
+  function updateReading() {
+    var offset = topbar.offsetHeight + (mobile.matches ? nav.offsetHeight + 8 : 24);
+    var sectionOffset = offset + 'px';
+    if (root.style.getPropertyValue('--section-offset') !== sectionOffset) {
+      root.style.setProperty('--section-offset', sectionOffset);
+    }
+    var maxScroll = root.scrollHeight - root.clientHeight;
+    var fraction = maxScroll > 0 ? Math.min(1, Math.max(0, scrollY / maxScroll)) : 0;
+    progress.style.transform = 'scaleX(' + fraction + ')';
+    floatingTop.hidden = !mobile.matches || scrollY < 480;
+    activateSection(Math.min(offset, root.clientHeight - 1), maxScroll > 0 && scrollY >= maxScroll - 1);
+  }
+  function queueReadingUpdate() {
+    if (!scrollFrame) scrollFrame = requestAnimationFrame(function() {
+      scrollFrame = 0;
+      updateReading();
+    });
+  }
+  window.addEventListener('scroll', queueReadingUpdate, {passive:true});
+  window.addEventListener('resize', connectSections);
+  window.addEventListener('load', connectSections);
+  if ('ResizeObserver' in window) new ResizeObserver(queueReadingUpdate).observe(document.body);
+  floatingTop.addEventListener('click', function() { window.scrollTo(0, 0); });
+  if (dark.addEventListener) dark.addEventListener('change', updateTheme);
+  else dark.addListener(updateTheme);
+  updateTheme();
+  connectSections();
+  ` : ''}
   function fmt(iso){ var p = iso.split('-'); var w = ['일','월','화','수','목','금','토'][new Date(iso + 'T00:00:00').getDay()]; return p[1] + '.' + p[2] + ' (' + w + ')'; }
   function drawList(){
     var html = '', month = '';
@@ -122,7 +283,7 @@ function buildBriefingEmail(d, opts = {}) {
     try { history.replaceState(null, '', date === LATEST ? location.pathname : '#issue=' + date); } catch (e) {}
     drawList();
     if (anchor) { var el = $(anchor); if (el) { el.scrollIntoView({ block: 'center' }); el.classList.add('flash'); setTimeout(function(){ el.classList.remove('flash'); }, 2200); } }
-    else window.scrollTo(0, 0);
+    else window.scrollTo(0, 0);${opts.pwa ? '\n    connectSections();' : ''}
   }
   function search(q){
     q = q.trim().toLowerCase(); var out = [];
@@ -159,7 +320,7 @@ function buildBriefingEmail(d, opts = {}) {
   drawList();
   var h = location.hash.match(/issue=(\\d{4}-\\d{2}-\\d{2})/); if (h && h[1] !== LATEST) show(h[1]);
 })();`;
-    return `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(d.headline)} | HR AI Briefing</title>${opts.pwa ? `<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#16263b"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="HR AI 브리핑"><link rel="apple-touch-icon" href="icon-192.png"><link rel="icon" href="icon-192.png">` : ""}<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><style>${WEB_CSS}</style></head><body id="top"><header class="topbar"><div class="brand"><span class="brandmark">AI</span>HR AI Briefing</div><small>INTELLIGENCE FOR BETTER WORK</small></header><div class="shell"><div class="hero" id="hero-root">${r.hero}</div><div class="layout"><aside class="sidebar"><div class="nav-label">IN THIS BRIEFING</div><nav aria-label="브리핑 섹션" id="nav-root">${r.nav}</nav><div class="side-note" id="note-root">${r.note}</div><div class="archive" aria-label="지난 브리핑"><div class="archive-head"><span>ARCHIVE</span><em id="arc-total"></em></div><div class="archive-tabs" role="tablist"><button type="button" class="on" data-tab="list">날짜별</button><button type="button" data-tab="search">기사 검색</button></div><div class="archive-body"><div id="arc-pane-list"><div id="arc-list"></div></div><div id="arc-pane-search" hidden><input id="arc-q" class="arc-search" type="search" placeholder="키워드 (예: 채용, LG전자, Gemini)"><div id="arc-results"></div></div></div><div class="archive-foot">최근 1년치 브리핑이 누적됩니다</div></div></aside><main><div id="viewing" class="viewing-banner"><span id="viewing-text"></span><button type="button" id="back-latest">최신호로 돌아가기 →</button></div><div id="main-root">${r.main}</div></main></div></div><script type="application/json" id="archive-data">${archiveJson}</script><script>${script}</script>${opts.pwa ? `<script>if("serviceWorker" in navigator){addEventListener("load",function(){navigator.serviceWorker.register("sw.js")})}</script>` : ""}</body></html>`;
+    return `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1${opts.pwa ? ",viewport-fit=cover" : ""}"><title>${esc(d.headline)} | HR AI Briefing</title>${opts.pwa ? `<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#16263b"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="HR AI 브리핑"><link rel="apple-touch-icon" href="icon-192.png"><link rel="icon" href="icon-192.png">` : ""}<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><style>${WEB_CSS}${opts.pwa ? PWA_CSS : ""}</style></head><body id="top">${opts.pwa ? `<button type="button" class="floating-top" id="floating-top" hidden>맨 위로 ↑</button>` : ""}<header class="topbar">${opts.pwa ? `<div class="reading-progress" aria-hidden="true"><span></span></div>` : ""}<div class="brand"><span class="brandmark">AI</span>HR AI Briefing</div><small>INTELLIGENCE FOR BETTER WORK</small></header><div class="shell"><div class="hero" id="hero-root">${r.hero}</div><div class="layout"><aside class="sidebar"><div class="nav-label">IN THIS BRIEFING</div><nav aria-label="브리핑 섹션" id="nav-root">${r.nav}</nav><div class="side-note" id="note-root">${r.note}</div><div class="archive" aria-label="지난 브리핑"><div class="archive-head"><span>ARCHIVE</span><em id="arc-total"></em></div><div class="archive-tabs" role="tablist"><button type="button" class="on" data-tab="list">날짜별</button><button type="button" data-tab="search">기사 검색</button></div><div class="archive-body"><div id="arc-pane-list"><div id="arc-list"></div></div><div id="arc-pane-search" hidden><input id="arc-q" class="arc-search" type="search" placeholder="키워드 (예: 채용, LG전자, Gemini)"><div id="arc-results"></div></div></div><div class="archive-foot">최근 1년치 브리핑이 누적됩니다</div></div></aside><main><div id="viewing" class="viewing-banner"><span id="viewing-text"></span><button type="button" id="back-latest">최신호로 돌아가기 →</button></div><div id="main-root">${r.main}</div></main></div></div><script type="application/json" id="archive-data">${archiveJson}</script><script>${script}</script>${opts.pwa ? `<script>if("serviceWorker" in navigator){addEventListener("load",function(){navigator.serviceWorker.register("sw.js")})}</script>` : ""}</body></html>`;
   }
 
   // ───────────────── 메일 본문: 데스크톱 웹 디자인을 인라인 스타일로 재현 (모바일 맞춤 금지, 글꼴 Pretendard) ─────────────────
