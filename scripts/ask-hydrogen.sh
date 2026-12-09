@@ -16,6 +16,8 @@ prompt="도구(파일·명령·검색)를 쓰지 말고, 아래 지시에 대한
 run_gemini() { echo "Hydrogen 사용 불가($1) → Gemini 무료 API 로 대체" >&2
   if [[ -n "$ctx" ]]; then printf '%s' "$ctx" | "$here/ask-gemini.sh" "$2"; else "$here/ask-gemini.sh" "$2" < /dev/null; fi; exit $?; }
 command -v agy >/dev/null || run_gemini "agy 미설치" "$1"
+# agy 는 지시문을 명령줄 인자로 받으므로 인자 길이 제한(약 128KB) 아래에서만 쓴다
+(( ${#prompt} < 100000 )) || run_gemini "자료가 100KB 초과" "$1"
 [[ -s "$HOME/.gemini/antigravity-cli/antigravity-oauth-token" ]] || run_gemini "미로그인" "$1"
 work="$(mktemp -d)"; out="$(mktemp)"; trap 'rm -rf "$work" "$out"' EXIT
 if (cd "$work" && timeout 600 agy -p "$prompt" --model "gemini-4-hydrogen-$effort" --sandbox \

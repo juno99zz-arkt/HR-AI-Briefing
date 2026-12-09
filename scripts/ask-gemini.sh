@@ -11,18 +11,23 @@ set -euo pipefail
 models="${GEMINI_MODEL:-gemini-3.5-flash gemini-3.5-flash-lite}"
 max="${GEMINI_MAX_CALLS:-50}"
 counter="/tmp/gemini-calls-$(date +%F)"
-ctx=""; if [[ -p /dev/stdin || -f /dev/stdin ]]; then ctx="$(cat)"; fi
+tmp="$(mktemp -d)"; trap 'rm -rf "$tmp"' EXIT
+# 자료는 인자·환경변수 길이 제한(약 128KB)을 피하려 파일로 다룬다
+if [[ -p /dev/stdin || -f /dev/stdin ]]; then cat > "$tmp/ctx"; else : > "$tmp/ctx"; fi
+printf '%s' "$1" > "$tmp/prompt"
 for model in $models; do
-  n=$(( $(cat "$counter" 2>/dev/null || echo 0) + 1 ))
+  prev="$(cat "$counter" 2>/dev/null || true)"; [[ "$prev" =~ ^[0-9]+$ ]] || prev=0
+  n=$(( prev + 1 ))
   if (( n > max )); then echo "Gemini 호출 상한($max/일) 도달: 무료 한도 보호로 중단" >&2; exit 4; fi
   echo "$n" > "$counter"
-  body=$(PROMPT="$1" CTX="$ctx" MODEL="$model" node -e '
-const p=process.env.PROMPT, c=process.env.CTX;
+  MODEL="$model" node -e '
+const fs=require("fs"), d=process.argv[1];
+const p=fs.readFileSync(d+"/prompt","utf8"), c=fs.readFileSync(d+"/ctx","utf8");
 const content = c ? p + "\n\n--- 자료 ---\n" + c : p;
-process.stdout.write(JSON.stringify({model:process.env.MODEL,messages:[{role:"user",content}]}));')
+fs.writeFileSync(d+"/body.json", JSON.stringify({model:process.env.MODEL,messages:[{role:"user",content}]}));' "$tmp"
   resp=$(curl -sS --max-time 180 -w '\n%{http_code}' \
     https://generativelanguage.googleapis.com/v1beta/openai/chat/completions \
-    -H "Authorization: Bearer proxy-injected" -H "Content-Type: application/json" -d "$body")
+    -H "Authorization: Bearer proxy-injected" -H "Content-Type: application/json" --data-binary @"$tmp/body.json")
   code="${resp##*$'\n'}"; json="${resp%$'\n'*}"
   case "$code" in
     200) printf '%s' "$json" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s).choices[0].message.content))'
