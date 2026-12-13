@@ -1,0 +1,247 @@
+{
+ "headline": "12월 둘째 주 AI 브리핑",
+ "pubDate": "2026년 12월 14일 월요일",
+ "readTime": "9분",
+ "nextDate": "12월 21일 월요일",
+ "summary": [
+  "구름이 기업 채용·역량 평가 5건(응시자 2,210명)을 분석한 결과 AI 사용을 막은 신입 개발자 시험에서 43.2%가 0점을 받았고, SK하이닉스·신한은행은 ‘AI 대필’ 우려에 자기소개서를 없애고 AI 활용 과정까지 보는 심층면접을 도입했습니다. McLean & Co.는 AI 도입 초기에 HR 업무 여력이 오히려 줄어든다고 봤고, TechEquity 조사에서는 미국 테크 노동자 78%가 AI로 업무 스트레스가 늘었다고 답했습니다.",
+  "현대위아는 첫 임직원 AI 해커톤 ‘2026 AX 플레이 데이’에 51개 팀 126명이 참가했고, 올해 초부터 사무·연구직 전원에게 ‘AX 리터러시’ 교육을 해 왔습니다. KT는 상무보·경영임원을 약 25% 줄이고 AX 조직을 확대했으며, HR Brew는 킨드릴·도시바 등 미국 HR 리더 4인의 2027년 AI 구상(스킬 기반 배치, 채용·직원 지원 에이전트)을 전했습니다.",
+  "OpenAI는 한 요청을 하루 넘게 처리하는 ‘지속 모드’를 갖춘 GPT-6.3 Astra를 API 가격 동결(입력 $8·출력 $40)로 출시했고, 구글은 자체 회사 계정을 받는 Workspace 팀 에이전트 ‘미니’를 공개했습니다. 호주에서는 호주우정청 전현직 직원 33만5천 명의 정보가 노출되는 등 ‘AI가 키운 해킹’이 잇따랐고, 메타는 개인 에이전트 ‘뮤즈’를 국내 9개 제휴사와 함께 출시했습니다.",
+  "유튜브에서는 OpenAI의 GPT-6.3 Astra 공식 소개 영상(142만 회)과 앤트로픽 수학자의 ‘수학 난제 8개 해결’ 주장을 다룬 Fireship 영상(126만 회)이 화제였고, 조코딩 주간 IT뉴스와 ‘AX의 문제는 일하는 방식 재설계’라는 이중학 동국대 교수의 티타임즈TV 강좌가 올라왔습니다.",
+  "최태원 대한상의 회장은 AI 덕분에 ‘1인 1회사’ 개념이 무너지고 ‘멀티잡’ 시대가 온다고 했고, 시스코 지투 파텔 사장은 AI 에이전트를 회의에 보내면서도 “You always have to have a human accountable for when something goes wrong.”이라고 강조했습니다. Cognition 스콧 우 CEO는 입사를 거절한 후보 목록을 ‘0’으로 만드는 것이 목표라며 채용에 가장 많은 시간을 쓴다고 밝혔습니다.",
+  "LMArena 종합 순위표는 3주째 11월 22일 기준에서 갱신되지 않아 Gemini 4 Carbon(1527점) 1위 등 상위 10위가 그대로입니다. Artificial Analysis 지수에는 GPT-6.3 Astra(Max)가 64점으로 2위에 새로 들어왔고, 1위는 Fable 5.2(Max) 65점으로 유지됐습니다."
+ ],
+ "sections": [
+  {
+   "label": "01 · HR 특화 AI 동향",
+   "title": "채용·평가·조직관리에 적용되는 AI",
+   "tag": "동향",
+   "items": [
+    {
+     "title": "구름, 기업 채용·역량 평가 5건(응시자 2,210명) 분석 — AI 사용을 막은 신입 개발자 시험에서 43.2%가 ‘0점’, AI 에이전트 과제는 상·하위 25% 점수가 4배 차이",
+     "body": "소프트웨어 교육·평가 플랫폼 구름이 패션·유통·IT 기업 3곳이 올해 치른 채용·역량 평가 5건(응시자 총 2,210명)을 분석했습니다. 한 패션 이커머스 기업은 신입 개발자 채용 시험에서 AI 사용을 막았는데, 응시자 1,300여 명 중 43.2%가 0점을 받았습니다. 구름은 기업들의 AI 역량 평가를 차단형·협업형·검증형·구현형 네 가지로 나눴고, 재직 개발자 40여 명에게 AI 에이전트로 코드를 쓰게 한 구현형 평가에서는 상위 25% 평균 865점, 하위 25% 216점(1,000점 만점)으로 4배 차이가 났습니다. 김대웅 구름 AX컨설팅센터 본부장은 \"AI를 잘 쓴다는 게 무엇인가를 정의하는 것이 채용 시험에서 중요해지고 있다\"고 말했습니다. 평가 솔루션 업체가 고객사 3곳의 자료를 분석한 결과이고 기업명이 공개되지 않아, 업계 전체로 넓혀 해석하기는 어렵습니다.",
+     "source": "서울신문",
+     "date": "2026.12.06",
+     "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/06/20261206500092",
+     "linkText": "[단독]AI 막았더니 43%가 ‘0점’… 기업들 ‘AI 인재 뽑기’ 실험 중"
+    },
+    {
+     "title": "‘AI 대필’ 우려에 자기소개서 없애는 기업들 — SK하이닉스는 20~30분 면접을 반나절 ‘하프데이 심층면접’으로, 신한은행은 ‘AI 협업 면접’ 신설",
+     "body": "AI가 자기소개서와 면접 답변 준비까지 돕게 되면서 지원자의 실제 역량을 가려내려고 채용 절차를 바꾸는 기업이 늘고 있습니다. SK하이닉스는 올해 하반기 신입 채용에서 기존 자기소개서 서식을 없애고, 20~30분이던 면접을 반나절 동안 과제와 인터뷰를 하는 ‘하프데이 심층면접’으로 늘렸습니다. 심층면접은 문제해결 발표(PT), AI 기반 화상면접(A!sk), 그룹 토론으로 이뤄지며, PT에서는 지원자가 LLM으로 답안을 쓰게 하고 AI에 던진 질문과 결과를 검증·보완한 과정까지 평가합니다. 신한은행은 하반기 신입행원 채용부터 자기소개서를 폐지하고 영상 인터뷰를 도입했으며, 면접을 심층면접·그룹면접·AI 협업 면접으로 나눴습니다. 기업 몇 곳의 사례를 묶은 기획 기사이고 각 제도의 효과를 보여 주는 수치는 없어, 업계 전반의 흐름으로 일반화하는 데는 주의가 필요합니다.",
+     "source": "서울신문",
+     "date": "2026.12.09",
+     "url": "https://www.seoul.co.kr/news/plan/Recruitment-War-AgeAI/2026/12/10/20261210002001",
+     "linkText": "‘AI 대필’ 우려에 자소서 폐지… ‘심층면접’으로 옥석 가리는 기업들[AI시대 채용 전쟁]"
+    },
+    {
+     "title": "McLean & Co. ‘2027 HR 트렌드’ — “AI를 도입하면 HR 업무 여력은 오히려 먼저 줄어든다”, HR 우선순위 1위는 3년 연속 ‘리더 육성’",
+     "body": "McLean & Co.가 발표한 2027 HR 트렌드 보고서는 AI가 결국 HR의 운영 부담을 덜어 주겠지만, 도입 초기에는 업무량이 오히려 늘어난다고 봤습니다. 보고서는 \"HR must first invest time to make time\"이라며, 프로세스를 점검하고 데이터를 준비하는 사전 작업이 필요하다고 지적했습니다. 조사는 8~9월에 여러 산업의 응답자 약 1,000명을 대상으로 진행됐고, 응답자들은 3년 연속 ‘리더 육성’을 최우선 과제로 꼽았으며 조직 변화기의 채용과 조직문화 형성이 2·3위로 올라섰습니다. 윌 하워드 McLean 실무 리더는 HR이 \"decide what to reduce, redistribute, outsource, or postpone\"해야 한다고 말했습니다. HR Dive 기사에는 우선순위별 응답 비율 같은 세부 수치가 없고 보고서 원문은 확인하지 못했으므로, 업무 여력 감소는 측정치가 아닌 전망으로 읽어야 합니다.",
+     "source": "HR Dive",
+     "date": "2026.12.10",
+     "url": "https://www.hrdive.com/news/hr-should-expect-capacity-to-dip-as-it-implements-ai-research-says/877018/",
+     "linkText": "HR should expect capacity to dip as it implements AI, research says"
+    },
+    {
+     "title": "TechEquity 조사, 美 테크 노동자 373명 중 78% “AI로 업무 스트레스 늘었다” — 재직자 54% ‘회사가 내 AI 사용을 추적’, 실직자 81%는 AI 서류 심사 경험",
+     "body": "미국 비영리단체 TechEquity가 노동단체 What We Will과 함께 미국 테크 노동자 373명을 조사한 결과를 The Register가 보도했습니다. 응답자의 78%가 AI 때문에 업무 스트레스가 늘었다고 답했고, 재직자의 59%는 업무량이 늘었다고 했습니다. 재직자의 54%는 회사가 자신의 AI 도구 사용을 추적한다고 답했고, 71%는 AI 때문에 프로젝트 일정이 짧아졌다고 했습니다. 채용 쪽에서는 실직 응답자의 81%가 AI 서류 심사나 이력서 자동 탈락을 겪었고, 해고자의 47%는 ‘AI에 대한 기대’가 자신의 해고에 영향을 줬다고 봤습니다. 다만 표본이 작고 응답자 약 3분의 1이 해고 경험자라서 노동자 전체를 대표하기 어렵고, 조사 시기도 기사에 나와 있지 않습니다.",
+     "source": "The Register",
+     "date": "2026.12.07",
+     "url": "https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817",
+     "linkText": "Tech workers say AI means more work, more stress"
+    }
+   ]
+  },
+  {
+   "label": "02 · 경쟁사·타사 도입 사례",
+   "title": "국내외 기업 HR AI 도입 벤치마킹",
+   "tag": "사례",
+   "items": [
+    {
+     "title": "현대위아, 첫 임직원 AI 해커톤 ‘2026 AX 플레이 데이’ — 51개 팀 126명 참가, 연초부터 사무·연구직 전원 ‘AX 리터러시’ 교육",
+     "body": "현대위아가 12월 9~10일 경남 창원 이룸재에서 임직원 대상 첫 AI 해커톤 ‘2026 AX 플레이 데이’를 열었습니다. 정해진 시간 안에 아이디어를 실제 작동하는 서비스로 만드는 방식이며, 사전 심사를 거친 51개 팀 126명이 참가했습니다. 주제는 데이터 분석, 문서 요약·자동화, 기술·정보 리서치, 업무 프로세스 자동화, 안전·품질·설비·물류 자동화 등이고, 현업 적용 가능성·결과물 완성도·AI 활용 능력을 기준으로 시상할 계획입니다. 회사는 올해 초부터 전 사무·연구직을 대상으로 ‘AX 리터러시’ 교육을 해 왔고, 관계자는 “구성원이 직접 AI를 사용해 자신의 업무 효율을 높여 보는 것이 AX 전환의 출발점이라고 생각한다”고 말했습니다. 수상작과 실제 현업 적용 여부는 아직 발표되지 않았고, 교육 이수율 같은 성과 수치도 기사에 없습니다.",
+     "source": "이투데이",
+     "date": "2026.12.10",
+     "url": "https://www.etoday.co.kr/news/view/2659098",
+     "linkText": "현대위아, 첫 AI 해커톤 개최…전사 AX 전환 가속"
+    },
+    {
+     "title": "KT, 2027년 상무보·경영임원 약 25% 감축하고 AX 조직 확대 — AX사업본부를 둘로 나누고 AX컨설팅본부·AX디지털혁신본부 신설",
+     "body": "KT가 12월 4일 2027년 임원인사와 조직개편을 발표하며 상무보·경영임원 규모를 전년보다 약 25% 줄였습니다. 올해는 신규 상무보 승진을 하지 않고 검증된 기존 상무보의 임원 승진을 늘렸으며, 그룹사를 포함한 임원 승진자는 부사장 4명·전무 7명·상무 50명 등 61명입니다. 조직은 AX사업본부를 AX플랫폼사업본부와 AX솔루션사업본부로 확대 개편하고, B2B에는 AX컨설팅본부를, 고객부문에는 AX디지털혁신본부를 새로 만들었습니다. 인재실·홍보실을 둔 경영지원부문도 신설됐고, 박윤영 대표는 “빠른 의사결정과 강한 실행력을 바탕으로 확실한 성장을 만들어 가겠다”고 말했습니다. 기사는 임원 감축을 AI의 업무 대체와 연결하지 않았고, 임직원의 AI 활용을 평가에 반영한다는 내용도 없으며, 수집 기간보다 앞선 12월 4일 기사입니다.",
+     "source": "머니투데이방송(MTN)",
+     "date": "2026.12.04",
+     "url": "https://news.mtn.co.kr/article/2026120414562716642",
+     "linkText": "KT, 상무보·경영임원 25% 줄인다…AI 사업 조직 확대"
+    },
+    {
+     "title": "美 HR 리더 4인의 2027년 AI 구상 — 도시바는 채용·직원 지원에 AI 에이전트 검토, 킨드릴은 AI로 직원 스킬을 파악해 프로젝트에 배치",
+     "body": "미국 인사 전문 매체 HR Brew가 킨드릴(Kyndryl)·래티스(Lattice)·도시바(Toshiba)·어소리티 브랜즈(Authority Brands)의 인사 책임자 4명에게 2027년 AI 활용 계획을 물었습니다. 공통된 방향은 AI를 시험 단계에서 실제 성과 단계로 옮기되 사람의 판단은 남겨 두겠다는 것입니다. 킨드릴 CHRO 마크 폴렉은 AI로 직원 스킬을 파악해 고객 프로젝트에 연결하고 스킬 공백을 미리 찾겠다고 했고, 도시바 CHRO 제이슨 디센츠는 채용과 직원 지원의 반복적인 HR 업무를 AI 에이전트로 자동화하는 방안을 검토하고 있습니다. 래티스의 소피 허콤은 에이전트가 누구의 권한으로 움직이고 어디서 사람이 감독하는지 규칙이 필요하다며 \"AI adoption is not the goal\"이라고 말했습니다. 인터뷰를 바탕으로 한 계획이라 수치 목표나 효과 측정 결과는 기사에 없고, 12월 2일 기사라 수집 기간보다 앞섭니다.",
+     "source": "HR Brew",
+     "date": "2026.12.02",
+     "url": "https://www.hr-brew.com/stories/how-four-hr-chiefs-are-approaching-ai-in-2027",
+     "linkText": "How four HR chiefs are approaching AI in 2027"
+    }
+   ]
+  },
+  {
+   "label": "03 · AI 업계 주요 이슈",
+   "title": "이번 주 산업 동향",
+   "tag": "이슈",
+   "items": [
+    {
+     "title": "OpenAI, 새 플래그십 ‘GPT-6.3 Astra’ 출시 — 음성·화면 동작까지 이해, 한 요청을 하루 넘게 수행하는 ‘지속 모드’, API 가격은 동결($8/$40)",
+     "body": "OpenAI가 12월 11일 새 플래그십 모델 GPT-6.3 Astra를 출시하고 ChatGPT·Codex의 Plus, Pro, Business, Edu, Enterprise 사용자에게 배포를 시작했습니다. 소리와 컴퓨터 화면 속 동작까지 이해하는 OpenAI의 첫 모델이며, 함께 나온 ‘지속 모드(persistent mode)’는 한 요청을 몇 시간, 때로는 하루 넘게 처리합니다. API 가격은 GPT-6.2 Astra와 같은 입력 100만 토큰당 $8, 출력 $40이고, Plus·Pro·Business 요금제의 Astra 사용량은 GPT-6.2 대비 3배로 늘었습니다. 샘 올트먼 CEO는 \"Clearly, there was stuff people didn't like about 6.2\"라고 말했습니다. 벤치마크 우위는 OpenAI가 직접 발표한 수치이고 일부 지표는 Fable 5.2가 더 높았으며, 사이버보안 위험 ‘Critical’·자기개선 위험 ‘High’ 등급이라 기업 도입 시 권한 통제를 함께 검토해야 합니다.",
+     "source": "Fortune",
+     "date": "2026.12.11",
+     "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+     "linkText": "OpenAI launches a new flagship model, GPT-6.3 Astra: 'Clearly, there was stuff people didn't like about 6.2,' CEO Sam Altman says"
+    },
+    {
+     "title": "구글, Workspace에 ‘Gemini 에이전트’와 AI 동료 ‘미니’ 공개 — 팀 미니는 자체 회사 계정·이메일을 받고, 엔터프라이즈는 관리자가 켜야 생성",
+     "body": "구글이 12월 9일 Google Workspace에 목표만 주면 여러 앱에 걸친 업무를 끝까지 처리하는 ‘Gemini 에이전트’와 특화 에이전트 ‘미니(minis)’를 공개했습니다. 개인 미니는 사용자 본인 권한 안에서만 움직이고, 팀 미니는 name@agents.yourcompany.com 형태의 자체 계정과 이메일·드라이브·캘린더를 받아 공유받은 폴더·스레드에서만 일합니다. 엔터프라이즈 조직에서는 팀 미니 생성이 기본으로 꺼져 있어 관리자가 특정 그룹에만 켤 수 있고, 관리 콘솔에서 사람 승인 규칙·감사 기록·사용량과 지출을 관리합니다. 에이전트 신원은 Microsoft Entra ID로도 관리할 수 있습니다. 팀 미니는 프리뷰이고 가격은 공개되지 않았으며, 맞춤 DLP 정책은 ‘곧 제공’, 규제 업종용 데이터 거주·컴플라이언스 통제는 2027년 초 예정이라 당장 전사 도입에는 제약이 있습니다.",
+     "source": "Google Workspace Blog",
+     "date": "2026.12.09",
+     "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+     "linkText": "Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace"
+    },
+    {
+     "title": "호주 대기업 해킹 잇따라 — 호주우정청 고객 500만 명·전현직 직원 33만5천 명 정보 노출, 법무장관 “AI가 키운 세계적 공격 급증의 일부”",
+     "body": "호주에서 Woolworths, 호주우정청(Australia Post), Monash IVF, Megaport 등 대형 기업이 1주일 사이 잇따라 해킹 피해를 보고했습니다. 미셸 롤런드 법무장관은 이를 AI의 취약점 공략 능력이 키운 세계적 공격 급증의 일부라고 규정했습니다. Woolworths의 첫 공격은 고객 1,400만 명에게 영향을 줬고, 호주우정청은 고객 500만 명과 전현직 직원 33만5천 명의 정보가 노출됐다고 밝혔으며, 토니 버크 사이버보안 장관은 취약점 발견부터 실제 악용까지 걸리는 시간이 31분으로 줄었다고 말했습니다. 직원 개인정보도 주요 피해 대상이라는 점에서 인사 데이터 보안을 점검할 계기입니다. 다만 개별 사건에서 AI가 쓰였는지는 확인되지 않았고, ‘AI 에이전트가 도왔을 가능성’은 전문가 추정입니다.",
+     "source": "The Star (Reuters)",
+     "date": "2026.12.09",
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/12/09/australia-latest-victim-in-global-surge-of-ai-fuelled-hacks",
+     "linkText": "Australia latest victim in global surge of AI-fuelled hacks"
+    },
+    {
+     "title": "메타, 개인 AI 에이전트 ‘뮤즈’ 국내 정식 출시 — 11번가·무신사·CJ올리브영 등 국내 9곳과 제휴, 민감한 작업은 사용자 승인 후 실행",
+     "body": "메타가 12월 10일 사용자의 목표에 맞춰 계획을 세우고 작업을 직접 수행하는 개인 AI 에이전트 ‘뮤즈(Muse)’를 한국에 정식 출시했습니다. 오래 걸리는 작업은 앱을 닫은 뒤에도 계속 처리하며, 국내에서는 11번가, 마이리얼트립, 무신사·29CM, 쏘카, 요기요, 지니뮤직, CJ온스타일, CJ올리브영, G마켓과 제휴했습니다. 클라우드 전용 가상 머신 ‘뮤즈 시큐어 VM’에서 따로 작동해 비밀번호와 결제 정보는 뮤즈가 직접 볼 수 없고, 이메일 발송 같은 민감한 작업은 실행 전에 사용자 승인을 받습니다. 김진아 메타코리아 대표는 \"뮤즈는 메타가 지향하는 개인화된 '슈퍼인텔리전스'를 일상에서 구현하기 위한 첫걸음\"이라고 말했습니다. 소비자용 서비스이고, 유료 요금제 가격과 사용자 수는 공개되지 않았습니다.",
+     "source": "전자신문",
+     "date": "2026.12.10",
+     "url": "https://www.etnews.com/20261210000079",
+     "linkText": "메타, AI 에이전트 '뮤즈' 국내 정식 출시"
+    }
+   ]
+  },
+  {
+   "label": "04 · Now Hot, AI 유튜브 콘텐츠",
+   "title": "이번 주 주목받은 AI 영상",
+   "tag": "영상",
+   "type": "video",
+   "items": [
+    {
+     "title": "OpenAI 새 주력 모델 ‘GPT-6.3 Astra’ 공식 소개 — “이 영상도 Astra가 처음부터 끝까지 만들었다”",
+     "channel": "OpenAI",
+     "date": "2026.12.11",
+     "views": "142만회",
+     "duration": "2분",
+     "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+     "thumbnail": "https://i.ytimg.com/vi/DqJv5m-Tr6s/hqdefault.jpg",
+     "body": "OpenAI가 새 주력 모델 GPT-6.3 Astra를 공개하며 올린 공식 발표 영상으로, 이번 주 AI 영상 가운데 조회수가 가장 높습니다. 설명란에 따르면 Astra는 이전 모델로는 끝내지 못하던 작업을 처음부터 끝까지 해내고 코딩·시각 디자인·전문 업무에서 성능을 끌어올렸으며, 이 영상도 Astra가 만들었고 Plus·Pro·Business 요금제 사용량은 GPT-6.2 Astra의 3배입니다. 회사가 직접 만든 홍보 영상이라 성능 주장은 외부 벤치마크(06섹션)와 실제 업무 테스트로 따로 확인해야 합니다. 설명란 기준으로 정리했습니다."
+    },
+    {
+     "title": "“앤트로픽 수학자가 OpenAI에게 연구를 숨기고 있다?” — 클로드와 함께 수학 난제 8개를 더 풀었다는 주장을 Fireship이 정리",
+     "channel": "Fireship",
+     "date": "2026.12.09",
+     "views": "126만회",
+     "duration": "5분",
+     "url": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+     "thumbnail": "https://i.ytimg.com/vi/UiZvk0CbId4/hqdefault.jpg",
+     "body": "개발자 채널 Fireship이 앤트로픽 소속 수학자의 주장을 다룬 영상으로, 이번 주 AI 관련 영상 가운데 조회수 상위권입니다. 설명란에 따르면 앤트로픽 수학자 레벤트 알포게는 자신과 클로드가 abc 추측, 스콜렘 문제 등 유명한 수학 난제 8개를 더 풀었다고 밝혔고, 영상은 이 주장을 짚어 봅니다. 협찬 광고(paper.design)가 들어가 있고 제목이 말줄임표로 끝나는 자극적인 형식이어서, 증명이 실제로 맞는지는 학계 검증이나 공식 발표로 따로 확인해야 합니다. 설명란 기준으로 정리했습니다."
+    },
+    {
+     "title": "조코딩 주간 IT뉴스 — GPT-6.3 Astra, 나노바나나 3, 앤트로픽 model 7, Claude Duet, Muse 한국 출시, 뇌 읽는 AI, MAI 신모델",
+     "channel": "조코딩 JoCoding",
+     "date": "2026.12.13",
+     "views": "4만회",
+     "duration": "2시간 9분",
+     "url": "https://www.youtube.com/watch?v=kEWVKWukX-I",
+     "thumbnail": "https://i.ytimg.com/vi/kEWVKWukX-I/hqdefault.jpg",
+     "body": "조코딩 채널이 한 주의 AI·IT 소식을 모아 다루는 주간 IT뉴스 방송입니다. 제목에 오른 주요 주제는 OpenAI GPT-6.3 Astra, 구글 나노바나나 3, 앤트로픽 model 7, Claude Duet, 메타 Muse 한국 출시, 뇌 신호를 읽는 AI, 마이크로소프트 MAI 신모델입니다. 2시간이 넘는 방송이고 제목의 ‘미쳤다’처럼 진행자의 평가가 섞인 표현이 있으므로, 필요한 부분만 골라 보고 확인된 사실은 각 회사의 공식 발표로 구분해야 합니다. 설명란에 요약·목차가 없어 영상 제목 기준으로 정리했습니다."
+    },
+    {
+     "title": "“AX에서 IT 이슈는 끝났다, 문제는 일하는 방식 재설계다” — 이중학 동국대 교수 (티타임즈TV)",
+     "channel": "티타임즈TV",
+     "date": "2026.12.08",
+     "views": "9,308회",
+     "duration": "20분",
+     "url": "https://www.youtube.com/watch?v=Sd0pTef7lnU",
+     "thumbnail": "https://i.ytimg.com/vi/Sd0pTef7lnU/hqdefault.jpg",
+     "body": "내년 기업 AX의 가장 큰 과제가 무엇인지 이중학 동국대 교수에게 묻는 ‘2027 IT 트렌드’ 강좌 영상입니다. 설명란에 따르면 AI는 널리 쓰이지만 조직 성과는 제자리라는 진단에서 시작해 워크플로 재설계, 사람과 AI의 업무 분담, 팀으로 협업하는 에이전트, AI 시대 사람의 핵심 역량인 ‘조정’을 다루며, 교수는 “망가진 프로세스에 에이전트를 올려봤자 여전히 망가진 프로세스”라고 말합니다. 직무 설계와 조직 개편을 고민하는 HR 관점에서 참고할 만하지만 한 연구자의 전망이므로 하나의 시각으로 보는 것이 좋습니다. 설명란 기준으로 정리했습니다."
+    }
+   ]
+  },
+  {
+   "label": "05 · 주요 인사의 멘트·주장",
+   "title": "업계 리더 발언",
+   "tag": "발언",
+   "items": [
+    {
+     "title": "“하루 8시간 일하던 것을 AI 덕분에 10~30분 만에 끝낼 수 있다면, 굳이 한 회사에서 한 가지 일만 할 이유가 없다” — 최태원(대한상공회의소 회장·SK그룹 회장)",
+     "body": "최태원 대한상의 회장은 12월 11일 한국은행에서 열린 ‘제5회 한국은행-대한상의 세미나’ 특별대담에서 AI 시대에는 한 사람이 한 회사에서 한 가지 일만 하는 근무 방식이 무너질 것이라고 말했습니다. 그는 \"'1인 1회사' 개념은 과거 산업사회 분업의 잔재\"라고 했습니다. 정형화된 단순 업무는 AI로 빠르게 대체되지만 복잡한 업무는 AI를 쓰면서 오히려 일이 늘어 사람이 더 필요해진다고 진단했고, 하루 3시간은 회사에서, 나머지 5시간은 다른 곳에서 일하는 ‘멀티잡’ 모델을 예로 들었습니다. 고용 형태, 겸업 규정, 근무시간 제도를 다시 생각해 볼 거리입니다. 다만 대담에서 내놓은 전망이고, 8시간 업무를 10~30분으로 줄인다는 말은 가정이지 실측 수치가 아닙니다.",
+     "source": "지디넷코리아",
+     "date": "2026.12.11",
+     "url": "https://zdnet.co.kr/view?no=20261211172241",
+     "linkText": "최태원 \"AI 에이전트·피지컬 AI…명함 10장 갖는 '멀티잡'시대로\""
+    },
+    {
+     "title": "“You always have to have a human accountable for when something goes wrong.” — 지투 파텔(시스코 사장 겸 최고제품책임자)",
+     "body": "시스코의 지투 파텔 사장은 12월 11일 실린 포춘 기사에서 자신은 이미 AI 에이전트를 회의에 보내고 있다고 밝혔습니다. 그는 AI 에이전트가 \"it's a matter of time before they actually provide the agenda for the meeting and they run the meeting\"이라고 내다봤습니다. 그러면서도 \"The provenance of responsibility always goes back to your human\"이라며, 에이전트가 한 일의 책임은 늘 그 에이전트를 쓴 사람에게 있다고 강조했습니다. 에이전트에게 일을 맡길 때 성과와 책임을 누구에게 둘지 정하는 데 참고할 만합니다. 다만 시스코는 10월에 Webex AI 에이전트를 내놓았고, 자사 제품을 파는 임원이 포춘과의 저녁 자리에서 한 발언이라는 점을 감안해야 합니다.",
+     "source": "Fortune",
+     "date": "2026.12.11",
+     "url": "https://fortune.com/2026/12/11/cisco-president-jeetu-patel-sending-his-ai-agent-to-meetings-only-a-matter-of-time-before-clones-are-running-productivity/",
+     "linkText": "Cisco product chief says he's already sending his AI agent to meetings—and it's only a matter of time before clones are running them for you"
+    },
+    {
+     "title": "“We have a list of every single time a candidate has ever said no to us, and our goal is to zero that list” — 스콧 우(Cognition 공동창업자·CEO)",
+     "body": "기업가치 780억 달러로 평가받는 AI 코딩 기업 Cognition의 스콧 우 CEO는 12월 10일 포춘 기사에서 자신이 가장 많은 시간을 쓰는 일은 채용이라고 밝혔습니다. 그는 입사 제안을 거절한 후보를 모두 목록으로 관리하며 이 목록을 0으로 만드는 것이 목표라고 했고, \"once you have a Cognition offer, it is our mission in life to make sure that you come and join.\"이라고 말했습니다. 유능한 후보라도 기준에 못 미치면 뽑지 않는다며 \"The more you can maintain that bar, the better.\"라고 했고, 직원 약 500~600명 중 약 140명이 창업자 출신이라고 합니다. AI 인재 경쟁 속에서 CEO가 직접 채용을 맡는 사례입니다. 다만 직원 수백 명 규모 스타트업의 이야기라 대기업 채용에 그대로 적용하기 어렵고, 팟캐스트 발언을 포춘이 옮긴 것입니다.",
+     "source": "Fortune",
+     "date": "2026.12.10",
+     "url": "https://fortune.com/2026/12/10/cognition-ceo-scott-wu-recruiting-top-task-for-78-billion-startup-leadership-ai-talent-war/",
+     "linkText": "CEO of $78 billion Cognition says he spends more time recruiting than anything else"
+    }
+   ]
+  },
+  {
+   "label": "06 · 주요 AI 모델 벤치마크",
+   "title": "LMArena 종합 순위 (실사용자 블라인드 평가 기반)",
+   "tag": "벤치마크",
+   "type": "benchmark",
+   "source": {
+    "name": "LMArena Text Arena",
+    "url": "https://lmarena.ai/leaderboard/text",
+    "asOf": "2026.11.22",
+    "note": "누적 투표 9,241,799건 · 모델 427개 (2026.12.14 확인, arena.ai로 이동 · 11.22 이후 갱신 없음)"
+   },
+   "rows": [
+    { "rank": 1, "model": "Gemini 4 Carbon (high)", "org": "Google", "score": 1527 },
+    { "rank": 2, "model": "Gemini 4 Argon (high)", "org": "Google", "score": 1520 },
+    { "rank": 3, "model": "Gemini 4 Neon (xhigh)", "org": "Google", "score": 1512 },
+    { "rank": 4, "model": "Muse Wonder (Max)", "org": "Meta", "score": 1512 },
+    { "rank": 5, "model": "Claude Opus 5.5 (high)", "org": "Anthropic", "score": 1507 },
+    { "rank": 6, "model": "Claude Fable 5 (high)", "org": "Anthropic", "score": 1504 },
+    { "rank": 7, "model": "Claude Opus 4.6 (high)", "org": "Anthropic", "score": 1503 },
+    { "rank": 8, "model": "Claude Fable 5.2 (Max)", "org": "Anthropic", "score": 1502 },
+    { "rank": 9, "model": "Claude Fable 5.1 (Max)", "org": "Anthropic", "score": 1502 },
+    { "rank": 10, "model": "Claude Opus 4.7 (high)", "org": "Anthropic", "score": 1501 }
+   ],
+   "note": "12월 14일에 확인한 LMArena 종합 순위표는 3주째 11월 22일 기준에 머물러 1~10위 모델·점수와 누적 투표 수(9,241,799건), 모델 수(427개)가 지난주와 같습니다. 1위 Gemini 4 Carbon(high, 1527점)과 2위 Argon(1520점)의 차이는 7점이고 개발사 분포는 Anthropic 6, Google 3, Meta 1이며, 모델별 ±오차·투표 수·잠정 표시는 페이지에 나오지 않아 비웠으니 1~2점 차 순위는 확정적이지 않습니다. 반면 Artificial Analysis 지수에는 12월 11일 출시된 GPT-6.3 Astra(Max)가 64점으로 2위에 새로 들어왔고, 지난주 공동 2위였던 GPT-6.2 Astra(Max)는 상위 5위 목록에서 빠져 Gemini 4 Neon(xhigh, 62점)이 단독 3위가 됐습니다(1위 Fable 5.2 65점, 4·5위는 그대로). 신모델이 아직 LMArena에 반영되지 않은 만큼, T/F는 GPT-6.3 Astra를 순위표만 보고 판단하기보다 기존 상위 모델과 같은 HR 과제로 직접 비교해 볼 만합니다.",
+   "cross": {
+    "name": "Artificial Analysis Intelligence Index",
+    "url": "https://artificialanalysis.ai/leaderboards/models",
+    "asOf": "2026.12.14 확인",
+    "rows": [
+     { "rank": 1, "model": "Claude Fable 5.2 (Max, default fallback)", "org": "Anthropic", "score": 65 },
+     { "rank": 2, "model": "GPT-6.3 Astra (Max)", "org": "OpenAI", "score": 64 },
+     { "rank": 3, "model": "Gemini 4 Neon (xhigh)", "org": "Google", "score": 62 },
+     { "rank": 4, "model": "Gemini 4 Carbon (high)", "org": "Google", "score": 60 },
+     { "rank": 5, "model": "Claude Opus 5.5 (Max, default fallback)", "org": "Anthropic", "score": 59 }
+    ]
+   }
+  }
+ ],
+ "implications": [
+  "구름 분석에서는 AI 사용을 막은 신입 개발자 시험 응시자의 43.2%가 0점을 받았고, SK하이닉스는 자기소개서를 없애고 지원자가 LLM에 던진 질문과 결과를 검증한 과정까지 평가합니다. 반면 TechEquity 조사에서 실직 응답자의 81%는 AI 서류 심사나 자동 탈락을 겪었다고 답했습니다. HR AI T/F는 채용 전형마다 ‘AI 사용 허용·차단’ 여부를 지원자에게 명시하고, AI 허용 과제에는 결과물보다 ‘AI 활용 과정’을 보는 평가 기준표를, AI가 지원자를 거르는 단계에는 사람 재검토 절차를 함께 마련할 것을 제안합니다.",
+  "McLean & Co.는 AI 도입 초기에 HR 업무 여력이 오히려 줄어든다며 \"HR must first invest time to make time\"이라고 했고, 이중학 교수는 “망가진 프로세스에 에이전트를 올려봤자 여전히 망가진 프로세스”라고 짚었습니다. 현대위아는 연초 전 사무·연구직 AX 리터러시 교육 뒤 51개 팀이 참가한 해커톤으로 현업이 직접 과제를 찾게 했습니다. T/F는 시범 과제 일정에 첫 분기 업무 여력 감소를 반영해 ‘줄이거나 미룰 HR 업무’ 목록을 먼저 정하고, 에이전트 적용 전에 대상 프로세스를 다시 그리는 단계를 넣을 것을 권합니다.",
+  "구글은 팀 에이전트에 자체 회사 계정을 주되 엔터프라이즈에서는 관리자가 켜야 생성되게 했고, 시스코 지투 파텔 사장은 에이전트가 한 일의 책임이 늘 사람에게 있다고 강조했습니다. 호주에서는 호주우정청 전현직 직원 33만5천 명의 정보가 노출되는 등 직원 데이터가 해킹의 주요 표적이 됐습니다. T/F는 HR 에이전트마다 책임자(사람)를 지정한 ‘에이전트 대장’(계정·권한·접근 가능한 인사 데이터·승인 규칙)을 만들고, 인사 데이터 접근 기록을 정보보안 부서와 함께 점검할 것을 제안합니다.",
+  "최태원 회장은 AI가 ‘1인 1회사’ 개념을 무너뜨린다고 했고, KT는 상무보·경영임원을 약 25% 줄이며 AX 조직을 키웠습니다. TechEquity 조사에서는 재직자의 54%가 회사가 자신의 AI 사용을 추적한다고 답했고 78%가 스트레스 증가를 호소했습니다. T/F는 AI 사용량을 성과 지표로 쓰기 전에 무엇을 왜 수집하는지 직원에게 알리는 원칙을 먼저 정하고, 겸업·근무시간 제도는 당장 바꾸기보다 중장기 검토 과제로 올려 둘 것을 권합니다."
+ ]
+}
